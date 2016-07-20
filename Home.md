@@ -1,5 +1,5 @@
-Welcome to the hello-world wiki!  
+Welcome to the **hello-world** wiki!  
 
-Yeah!, here we will explore the world of Spring framework (annotations-based configuration)  
+Yeah!, here we will explore the world of **Spring framework** (annotations-based configuration)  
 
 Let's roll...
