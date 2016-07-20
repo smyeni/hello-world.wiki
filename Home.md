@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki!
+Yeah!, here we will explore the world of Spring (annotations-based configuration)
+Let's roll...
